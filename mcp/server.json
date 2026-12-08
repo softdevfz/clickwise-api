@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.clickwise/mcp",
   "title": "Clickwise Affiliate Network",
-  "description": "Product search. Links are affiliate links: Clickwise may earn a commission if you buy through them.",
-  "version": "1.8.1",
+  "description": "Affiliate links, programs, deals and product search. Clickwise may earn a commission.",
+  "version": "1.8.2",
   "websiteUrl": "https://partners.clickwise.net/developers/",
   "repository": {
     "url": "https://github.com/softdevfz/clickwise-api",
