@@ -90,6 +90,7 @@ Links returned by these tools are affiliate links: if someone buys through them,
 - **Antigravity CLI plugin**: `agy plugin install https://github.com/softdevfz/clickwise-api`.
 - **Kimi Code CLI plugin** (same MCP server and skill): `/plugins install https://github.com/softdevfz/clickwise-api`, then `/reload`. It connects without a key; for the tools that need one, add the server to your Kimi Code MCP config with `"bearerTokenEnvVar": "CLICKWISE_API_KEY"`.
 - **Gemini CLI extension**: `gemini extensions install https://github.com/softdevfz/clickwise-api`. It adds the MCP server and [`GEMINI.md`](GEMINI.md) as context.
+- **Chrome extension for affiliates**: [Clickwise Link](https://chromewebstore.google.com/detail/clickwise-link/oafhldekpbdlbpleijilbggdgembheii). See if the store you're on is in your programs, with your rate and codes, and copy your link. It signs in with your Clickwise affiliate account.
 - **Agent Skill** for any agent that reads `SKILL.md` (Claude, Codex and others): [`skills/clickwise-affiliate-links`](skills/clickwise-affiliate-links/SKILL.md). Copy the folder into your agent's skills directory.
 
 Configs for **Claude Code, Cursor, Replit, Claude Desktop, VS Code, ChatGPT, Grok, Bolt, v0, Lovable and n8n**, plus the tool list, in [`mcp/`](mcp/README.md).
