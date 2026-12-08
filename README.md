@@ -6,7 +6,7 @@
 
 [Clickwise](https://partners.clickwise.net/developers/) is an affiliate network with an API built for developers and AI agents. Search **product feeds with GTINs from the networks**, get product links **tracked to you**, find and join affiliate programs, and pull your conversions. Use it over REST, from an AI agent through **MCP**, or from HasOffers-compatible tools.
 
-> **Affiliate disclosure:** links returned by the API and the MCP server are affiliate links. Clickwise may earn a commission on purchases made through them.
+> **Affiliate disclosure:** Links are affiliate links: Clickwise may earn a commission if you buy through them.
 
 This repo gets you from zero to a working call: quickstarts, thin clients, MCP configs and a deployable affiliate store.
 
@@ -81,7 +81,7 @@ gemini mcp add --transport http clickwise https://partners.clickwise.net/api/v1/
 
 Both buttons add the server URL without a key, which gives you the public tools. Cursor and Replit ask you to confirm before they add it. For the tools that need a key, add an `X-API-Key` header with your key to the server settings. Bolt, v0 and Lovable take the same URL as a custom MCP server: see the steps in [`mcp/`](mcp/README.md#connect).
 
-Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store, and Clickwise may earn a commission too.
+Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store. Clickwise may earn a commission if you buy through them.
 
 ### Plugins, extensions and skills
 

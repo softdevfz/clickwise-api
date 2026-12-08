@@ -1,6 +1,6 @@
 # Clickwise MCP server
 
-> **Affiliate disclosure:** links returned by the API and the MCP server are affiliate links. Clickwise may earn a commission on purchases made through them.
+> **Affiliate disclosure:** Links are affiliate links: Clickwise may earn a commission if you buy through them.
 
 Remote MCP server, Streamable HTTP: **`https://partners.clickwise.net/api/v1/mcp`**
 
@@ -43,7 +43,7 @@ Listed in the official MCP Registry as [`net.clickwise/mcp`](https://registry.mo
 
 The key is optional: without it you get every public tool. Get one at <https://partners.clickwise.net/developers/>. Never commit it; every config below reads it from the environment or asks for it.
 
-Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store, and Clickwise may earn a commission too.
+Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store. Clickwise may earn a commission if you buy through them.
 
 ### Claude Code
 
@@ -148,7 +148,7 @@ The text we use when a directory or marketplace lists this server.
 
 - **Name:** Clickwise
 - **Short description:** Affiliate programs, deals, tracked links and product search.
-- **Description:** Clickwise is an affiliate network with a remote MCP server and a REST API. With this server an agent can find affiliate programs that fit a site or channel, list current deals and create tracked affiliate links; with an API key it can also search products by GTIN or title. Program discovery and deals work without a key. Commission rates and terms are shown for each program. Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store, and Clickwise may earn a commission too.
+- **Description:** Clickwise is an affiliate network with a remote MCP server and a REST API. With this server an agent can find affiliate programs that fit a site or channel, list current deals and create tracked affiliate links; with an API key it can also search products by GTIN or title. Program discovery and deals work without a key. Commission rates and terms are shown for each program. Links returned by these tools are affiliate links: if someone buys through them, the publisher who shares them may receive a commission from the store. Clickwise may earn a commission if you buy through them.
 - **Server (Streamable HTTP, no key):** `https://partners.clickwise.net/api/v1/mcp`
 - **Icon:** [`assets/icon.png`](../assets/icon.png)
 - **Contact:** partnerships@clickwise.net
